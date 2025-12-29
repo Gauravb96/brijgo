@@ -1,0 +1,8 @@
+{
+  "name": "Brijgo",
+  "description": "A trust-first, people-centric identity and discovery platform for real-world skills in India.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

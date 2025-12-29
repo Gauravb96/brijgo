@@ -1,0 +1,55 @@
+
+import { TranslationSet } from './types';
+
+export const translations: Record<'EN' | 'HI', TranslationSet> = {
+  EN: {
+    welcome: "Brijgo",
+    subtitle: "Identity & Discovery for Real Skills",
+    searchPlaceholder: "Search for skills (Plumber, Tutor, Driver...)",
+    findNearby: "Find Professionals Nearby",
+    verifiedOnly: "Verified Profiles Only",
+    mapView: "Map View",
+    listView: "List View",
+    becomeBrijer: "Join as Brijer",
+    login: "Login",
+    verifyProfile: "Verification Required",
+    skills: "Skills",
+    distance: "Distance",
+    requestService: "Request via Brijgo",
+    identityVerified: "Verified by Brijgo",
+    trustScore: "Trust Score",
+    experienceLevel: "Experience",
+    workHistory: "Job History",
+    adminDashboard: "Admin Dashboard",
+    pendingVerifications: "Pending Reviews",
+    allBrijers: "Brijer Directory",
+    approve: "Approve",
+    reject: "Reject",
+    suspend: "Suspend Account"
+  },
+  HI: {
+    welcome: "बृजगो (Brijgo)",
+    subtitle: "कौशल की पहचान और खोज",
+    searchPlaceholder: "कौशल खोजें (प्लंबर, ट्यूटर, ड्राइवर...)",
+    findNearby: "आस-पास के पेशेवरों को खोजें",
+    verifiedOnly: "केवल सत्यापित प्रोफाइल",
+    mapView: "नक्शा देखें",
+    listView: "सूची देखें",
+    becomeBrijer: "बृजर बनें",
+    login: "लॉगिन",
+    verifyProfile: "सत्यापन आवश्यक",
+    skills: "कौशल",
+    distance: "दूरी",
+    requestService: "बृजगो के माध्यम से अनुरोध करें",
+    identityVerified: "बृजगो द्वारा सत्यापित",
+    trustScore: "ट्रस्ट स्कोर",
+    experienceLevel: "अनुभव स्तर",
+    workHistory: "कार्य इतिहास",
+    adminDashboard: "एडमिन डैशबोर्ड",
+    pendingVerifications: "पेंडिंग समीक्षा",
+    allBrijers: "बृजर निर्देशिका",
+    approve: "अनुमोदित करें",
+    reject: "अस्वीकार करें",
+    suspend: "खाता निलंबित करें"
+  }
+};
